@@ -86,7 +86,7 @@ jobs:
           PREVIEW_VERSION: 0.0.0-preview.${{ github.event.pull_request.number || github.run_number }}
         run: npm run tokens:build -- --version "$PREVIEW_VERSION"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: design-tokens-preview
           path: dist/tokens/
